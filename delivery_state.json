@@ -566,5 +566,9 @@
   "524542636": {
     "bale": false,
     "rubika": false
+  },
+  "524542640": {
+    "bale": false,
+    "rubika": true
   }
 }
